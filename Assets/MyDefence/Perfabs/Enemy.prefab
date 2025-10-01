@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 4603577589638913258}
   - component: {fileID: 5951519451933463814}
   - component: {fileID: 1196958012000434957}
-  - component: {fileID: 5622313834528701959}
+  - component: {fileID: -7342678062473606796}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -109,7 +109,7 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &5622313834528701959
+--- !u!114 &-7342678062473606796
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -121,3 +121,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 410c98cddc0caa8419396ff4a847425a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  target: {fileID: 0}
+  speed: 3
