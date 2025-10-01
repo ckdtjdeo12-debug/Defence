@@ -10,20 +10,18 @@ namespace MyDefence
         #region Variables
         //이동 목표 위치를 가지고 있는 오브젝트
         private Transform target;
-        
-        //이동 속도
-        public float speed = 3f; 
 
-        
+        //이동 속도
+        public float speed = 10f;
         #endregion
+
 
         #region Unity Event Method
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
         {
             //초기화
-
-
+            target = WayPoints.points[0];
         }
 
         // Update is called once per frame
@@ -34,21 +32,21 @@ namespace MyDefence
             this.transform.Translate(dir.normalized * Time.deltaTime * speed);
 
             //도착 판정
-            //타겟과 Enemy와 거리를 구한다
-            float distance = Vector3.Distance(target.position, this.transform.position);
-            if (distance <= 0.05f) 
+            //타겟과 Eenmy와 거리를 구해서 일정거리안에 들어오면 도착이라고 판정한다
+            float distance =  Vector3.Distance(target.position, this.transform.position);
+            if(distance <= 0.5f)
             {
-                Destroy(this.gameObject);
-                Debug.Log("도착했다");
+                Arrive();
             }
+
         }
         #endregion
 
         #region Custom Method
-        private void Arrive() 
+        private void Arrive()
         {
             Destroy(this.gameObject);
-            Debug.Log("도착했다");
+            
         }
         #endregion
     }
