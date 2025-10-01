@@ -122,3 +122,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   moveSpeed: 70
+  ImpactPrefab: {fileID: 7633545635170969732, guid: 327b265d39f36184c9587eebfad5df8d, type: 3}
