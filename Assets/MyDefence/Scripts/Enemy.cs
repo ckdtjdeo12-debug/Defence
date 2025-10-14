@@ -46,7 +46,6 @@ namespace MyDefence
         private void Arrive()
         {
             Destroy(this.gameObject);
-            
         }
         #endregion
     }

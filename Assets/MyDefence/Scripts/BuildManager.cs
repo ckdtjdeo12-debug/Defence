@@ -13,29 +13,29 @@ namespace MyDefence
         public static BuildManager Instance
         {
             get
-            { 
+            {
                 return instance;
             }
         }
 
         private void Awake()
         {
-            if (instance != null)
+            if(instance != null)
             {
                 Destroy(this.gameObject);
                 return;
             }
             instance = this;
             //DontDestroyOnLoad(this.gameObject);
-            
         }
         #endregion
 
         #region Variables
-        //타일에 설치할 프리펩 오브젝트를 저장하는 변수
-        //여러개의 타워 프리펩중 선택된 프리펩을 저장하는 변수
+        //타일에 설치할 프리팹 오브젝트를 저장하는 변수
+        //여러개의 타워 프리팹중 선택된 프리팹을 저장하는 변수
         private GameObject turretToBuild;
 
+        
         public GameObject machineGunPrefab;
         #endregion
 
@@ -49,7 +49,7 @@ namespace MyDefence
 
         #region CustomMethod
         public GameObject GetTurretToBuild()
-        { 
+        {
             return turretToBuild;
         }
         #endregion
